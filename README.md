@@ -1,5 +1,14 @@
 
 # FraudGuard AI
+
+## 🚀 Live Demo
+
+**Try FraudGuard AI online:**
+
+[Launch FraudGuard AI](https://fraudguard-ai-bz73p7c7xapp5uzhmealmsj.streamlit.app/)
+
+Explore real-time transaction fraud detection, bulk CSV analysis, risk analytics, SHAP explainability, and prediction history.
+
 ### Intelligent Financial Transaction Fraud Detection and Risk Analytics Platform
 
 FraudGuard AI is a machine learning-based application designed to identify potentially fraudulent financial transactions and support risk analysis through an interactive dashboard.
