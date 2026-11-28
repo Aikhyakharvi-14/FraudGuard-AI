@@ -1,0 +1,28 @@
+﻿# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset and generated data
+data/raw/
+data/processed/
+data/prediction_history.db
+
+# Sensitive files
+.env
+secrets.toml
+.streamlit/secrets.toml
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
